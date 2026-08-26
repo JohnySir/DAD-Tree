@@ -66,15 +66,3 @@ Open `draggerui-text.html` and change the `--BOX_SIZE` variable near line 13:
 ```
 
 The drop zone expands or contracts smoothly, and the Save button reposition itself automatically.
-
----
-
-## 📁 Repository Structure
-
-```
-DAD-Tree/
-├── draggerui-text.html    # Main single-file web app
-├── PROJECT_CONTEXT.md     # In-depth architectural documentation
-├── README.md              # Project overview and quick start guide
-└── To Add.md              # Formatting and styling specification
-```
